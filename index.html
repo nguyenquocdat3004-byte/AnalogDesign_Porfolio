@@ -1,237 +1,125 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Analog IC Design Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#F3F5F2; --ink:#1B2430; --muted:#55616E; --grid:#D3DAD8; --trace:#1F4FD8; --band:#DDE6FB; --card:#FFFFFF;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-  color-scheme:light;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--paper:#10161D; --ink:#E6EBEF; --muted:#9AA7B3; --grid:#26323D; --trace:#7EA2FF; --band:#1B2A4A; --card:#171F27; color-scheme:dark;}
-}
-:root[data-theme="dark"]{--paper:#10161D; --ink:#E6EBEF; --muted:#9AA7B3; --grid:#26323D; --trace:#7EA2FF; --band:#1B2A4A; --card:#171F27; color-scheme:dark;}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 "Inter Tight",system-ui,sans-serif}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
-h1{font-size:clamp(2.4rem,6vw,4rem);letter-spacing:-.02em}
-h2{font-size:1.9rem;margin-bottom:28px}
-h3{font-size:1.4rem}
-a{color:var(--trace)}
-a:focus-visible{outline:3px solid var(--trace);outline-offset:3px;border-radius:2px}
-header.top{display:flex;gap:20px;justify-content:flex-end;padding:20px 0;font-size:.95rem}
-header.top a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--grid)}
-header.top a:hover{border-color:var(--trace)}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:48px 0 48px}
-.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:34ch;margin:20px 0 28px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:11px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;border-radius:3px}
-.btn.primary{background:var(--ink);color:var(--paper)}
-.plot{background:var(--card);border:1px solid var(--grid);border-radius:3px;padding:14px}
-.plot svg{display:block;width:100%;height:auto}
-.plot figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
-.plot h3{font-size:1.25rem;margin:0 0 16px}
-.mix .row{margin-bottom:16px}
-.mix .top{display:flex;justify-content:space-between;font-weight:500}
-.mix output{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
-.mix .warn output{color:#D6453D;font-weight:600}
-.mix input{width:100%;accent-color:var(--trace);margin:8px 0 0}
-#why{min-height:5.6em;font-size:.95rem;margin:4px 0 10px}
-#reset{font:inherit;font-size:.9rem;background:none;border:1px solid var(--grid);color:var(--ink);padding:6px 14px;border-radius:3px;cursor:pointer}
-#reset:focus-visible{outline:3px solid var(--trace);outline-offset:2px}
-section{padding:48px 0;border-top:1px solid var(--grid)}
-.proj{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;padding:28px 0;border-bottom:1px solid var(--grid)}
-.proj:last-of-type{border-bottom:0}
-.proj .tech{color:var(--muted);font-size:.95rem;margin-top:4px}
-.proj p{margin:0 0 10px}
-dl.specs{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0;font-size:.97rem}
-dl.specs dt{color:var(--muted)}
-dl.specs dd{margin:0;font-weight:500;font-variant-numeric:tabular-nums}
-.links{margin-top:10px;font-size:.95rem}
-.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.job{margin-bottom:28px}
-.job ul{margin:10px 0 0;padding-left:20px}
-.job li{margin-bottom:6px}
-.muted{color:var(--muted)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
-.skills h3{font-size:1.1rem;margin-bottom:8px}
-.skills p{margin:0;color:var(--muted)}
-footer{padding:48px 0 64px;border-top:1px solid var(--grid)}
-@media (max-width:760px){.hero,.proj{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:no-preference){
-  .trace{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s ease-out .2s forwards}
-  @keyframes draw{to{stroke-dashoffset:0}}
-}
-</style>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    body {background-color: #0e1116}
+    p.p2 {margin: 0.0px 0.0px 28.0px 0.0px; font: 14.4px 'Helvetica Neue'; color: #8896a4; -webkit-text-stroke: #8896a4}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 17.0px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 17.0px 'Helvetica Neue'; color: #8896a4; -webkit-text-stroke: #8896a4; min-height: 20.0px}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'Helvetica Neue'; color: #7d7d7d; -webkit-text-stroke: #7d7d7d; background-color: #171717; min-height: 13.0px}
+    p.p7 {margin: 0.0px 0.0px 10.0px 0.0px; font: 11.4px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.2px 'Helvetica Neue'; color: #8896a4; -webkit-text-stroke: #8896a4}
+    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.4px 'Helvetica Neue'; color: #8896a4; -webkit-text-stroke: #8896a4}
+    p.p13 {margin: 0.0px 0.0px 10.0px 0.0px; font: 17.0px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb}
+    p.p14 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.4px 'Helvetica Neue'; color: #6b8dff; -webkit-text-stroke: #6b8dff}
+    p.p15 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.6px 'Helvetica Neue'; color: #8896a4; -webkit-text-stroke: #8896a4}
+    p.p16 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.6px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb}
+    span.s1 {font-kerning: none}
+    span.s2 {font-kerning: none; background-color: #12171d}
+    span.s3 {text-decoration: underline ; font-kerning: none}
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="hero">
-    <div>
-      <h1>Your Name</h1>
-      <p class="lead">Analog IC design projects. Tested at -40 °C, 125 °C, and 11 p.m. before the deadline.</p>
-    </div>
-    <figure class="plot" style="margin:0">
-      <h3>Analog design is all about trade-offs</h3>
-      <div class="mix">
-        <div class="row" id="row-pw"><div class="top"><label for="pw">Power</label><output id="o-pw"></output></div><input id="pw" type="range" min="0" max="1000" step="1" value="450"></div>
-        <div class="row" id="row-ga"><div class="top"><label for="ga">DC gain</label><output id="o-ga"></output></div><input id="ga" type="range" min="0" max="1000" step="1" value="500"></div>
-        <div class="row" id="row-bw"><div class="top"><label for="bw">Gain-bandwidth</label><output id="o-bw"></output></div><input id="bw" type="range" min="0" max="1000" step="1" value="300"></div>
-        <div class="row" id="row-pm"><div class="top"><label for="pm">Phase margin</label><output id="o-pm"></output></div><input id="pm" type="range" min="0" max="1000" step="1" value="600"></div>
-      </div>
-      <p id="why" aria-live="polite">Op-amp design is a budget. Every gain has a price.</p>
-      <button id="reset" type="button">Reset</button>
-      <figcaption>Rule-of-thumb coupling for intuition, not simulation data.</figcaption>
-    </figure>
-  </div>
-
-  <section id="projects">
-    <h2>Design projects</h2>
-
-    <article class="proj">
-      <div>
-        <h3>3rd-order sigma-delta modulator</h3>
-        <div class="tech">TSMC 90nm · switched-capacitor · 25.6 MHz clock</div>
-        <p>Single-loop, fully differential, 1-bit quantizer. Verified across Monte Carlo and PVT corners.</p>
-        <div class="links"><a href="reports/sigma-delta-modulator.pdf" target="_blank" rel="noopener">Read the report</a></div>
-      </div>
-      <dl class="specs">
-        <dt>SNR</dt><dd>83.5 dB (13.6-bit ENOB)</dd>
-        <dt>SFDR</dt><dd>90.6 dBc</dd>
-        <dt>Schreier FoM</dt><dd>155.5 dB at 3.17 mW</dd>
-        <dt>Input range</dt><dd>±400 mV, ~2% gain error</dd>
-      </dl>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>3.2 GHz integer-N PLL</h3>
-        <div class="tech">TSMC 90nm · cross-coupled LC-VCO · 399/400 divider</div>
-        <p>Delayed-reset DFF phase detector with no dead zone, differential charge pump, and a CMFB loop for matching.</p>
-        <div class="links"><a href="reports/pll-3p2ghz.pdf" target="_blank" rel="noopener">Read the report</a></div>
-      </div>
-      <dl class="specs">
-        <dt>Lock time</dt><dd>5 µs</dd>
-        <dt>Phase noise</dt><dd>-86.2 dBc/Hz at 1 MHz</dd>
-        <dt>VCO tuning</dt><dd>4%, 255.9 MHz/V</dd>
-        <dt>Reference spurs</dt><dd>-50 dBc</dd>
-      </dl>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>Class-AB differential op-amp</h3>
-        <div class="tech">IBM 180nm · ±0.9 V supply · dual differential pair · pre-layout</div>
-        <p>Fully differential class-AB amplifier with a 5-transistor OTA CMFB loop. The resistive common-mode detector is buffered, and a diode-connected replica cancels the added Vgs. Checked with a 200-run Monte Carlo.</p>
-        <div class="links"><a href="reports/class-ab-opamp.pdf" target="_blank" rel="noopener">Read the report</a></div>
-      </div>
-      <dl class="specs">
-        <dt>Loop gain</dt><dd>48 dB at 1 MHz (50.4 dB low frequency)</dd>
-        <dt>GBW</dt><dd>375 MHz</dd>
-        <dt>Phase margin</dt><dd>50° at 375 MHz</dd>
-        <dt>Settling (1%)</dt><dd>3.55 ns rising, 4.55 ns falling</dd>
-        <dt>CMFB loop</dt><dd>39.5 dB gain, 45.6° phase margin</dd>
-      </dl>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>Synchronous buck regulator</h3>
-        <div class="tech">TSMC 180nm · 4.8 V to 2.4 V · 100 kHz PWM · 2 A</div>
-        <p>Non-overlapping PWM drive with 1.5 to 2 ns dead time and a Type-III compensator.</p>
-        <div class="links"><a href="reports/buck-regulator.pdf" target="_blank" rel="noopener">Read the report</a></div>
-      </div>
-      <dl class="specs">
-        <dt>Efficiency</dt><dd>93% at 2 A</dd>
-        <dt>Load transient</dt><dd>&lt; 2% over/undershoot</dd>
-        <dt>Phase margin</dt><dd>&gt; 80°, 46 dB DC gain</dd>
-        <dt>Ripple</dt><dd>18 mV, 12% LIR</dd>
-      </dl>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>Three-stage low-dropout regulator</h3>
-        <div class="tech">180nm · Cadence Virtuoso · 1.8 V in, 1.6 V out · 50 mA</div>
-        <p>Current-mirror OTA error amplifier with a fast feed-forward path (Cf and Rf) that adds a left-half-plane zero and cuts transient peaking, driving a large PMOS pass device.</p>
-        <div class="links"><a href="reports/ldo-regulator.pdf" target="_blank" rel="noopener">Read the report</a></div>
-      </div>
-      <dl class="specs">
-        <dt>DC loop gain</dt><dd>59.3 dB at 50 mA</dd>
-        <dt>Phase margin</dt><dd>130° at 25 µA load</dd>
-        <dt>Quiescent power</dt><dd>83.5 µW (46.4 µA)</dd>
-        <dt>Settling</dt><dd>45 ns rising, 188 ns falling</dd>
-        <dt>Stability</dt><dd>CL up to 100 pF</dd>
-      </dl>
-    </article>
-
-    <article class="proj">
-      <div>
-        <h3>Two-stage Miller op-amp, full custom layout</h3>
-        <div class="tech">180nm · Cadence Virtuoso · Calibre · pad ring with ESD</div>
-        <p>Common-centroid matching and dummies. DRC and LVS clean. Post-layout results land within about 1% of pre-layout, except phase margin (-7.6°).</p>
-        <div class="links"><a href="reports/miller-opamp-layout.pdf" target="_blank" rel="noopener">Read the report</a></div>
-      </div>
-      <dl class="specs">
-        <dt>Gain</dt><dd>68.1 dB</dd>
-        <dt>GBW / PM</dt><dd>4.9 MHz / 43.2°</dd>
-        <dt>CMRR / PSRR+</dt><dd>63.1 dB / ~67 dB</dd>
-        <dt>Slew</dt><dd>1.52 / 1.37 V/µs</dd>
-      </dl>
-    </article>
-  </section>
-
-</div>
-
-<script>
-(function(){
-  var $=function(id){return document.getElementById(id);};
-  var M=[
-    {id:'pw',min:100,max:1000,u:' \u00b5W',nm:'power'},
-    {id:'ga',min:30,max:90,u:' dB',nm:'gain'},
-    {id:'bw',min:10,max:500,u:' MHz',nm:'bandwidth'},
-    {id:'pm',min:20,max:90,u:'\u00b0',nm:'phase margin'}];
-  // C[j][i]: how much metric j moves when metric i moves by 1 (normalized)
-  var C=[[0,.5,.6,.3],[.3,0,-.3,-.2],[.6,-.4,0,-.5],[-.2,-.3,-.5,0]];
-  var start=[.45,.5,.3,.6],n=start.slice();
-  var heads=[
-    ['Less power saves energy, but gain and bandwidth drop.','More power buys gain and bandwidth, but costs phase margin.'],
-    ['Less gain frees up power, bandwidth, and phase margin.','More gain costs power, and eats bandwidth and phase margin.'],
-    ['Less bandwidth saves power and buys gain and phase margin.','More bandwidth costs power, and eats gain and phase margin.'],
-    ['Less phase margin saves power and buys gain and bandwidth, but expect ringing.','More phase margin costs bandwidth and gain, and a bit more power.']];
-  function val(i){return M[i].min+n[i]*(M[i].max-M[i].min);}
-  function clamp(x){return Math.max(0,Math.min(1,x));}
-  function render(){
-    M.forEach(function(m,i){
-      $(m.id).value=Math.round(n[i]*1000);
-      $('o-'+m.id).textContent=Math.round(val(i))+m.u;
-    });
-    $('row-pm').className='row'+(val(3)<45?' warn':'');
-  }
-  function sign(x){return (x>=0?'+':'\u2212')+Math.abs(Math.round(x));}
-  M.forEach(function(m,i){
-    $(m.id).addEventListener('input',function(){
-      var before=M.map(function(_,k){return val(k);});
-      var d=this.value/1000-n[i];
-      n[i]+=d;
-      for(var j=0;j<4;j++){if(j!==i)n[j]=clamp(n[j]+C[j][i]*d);}
-      render();
-      var parts=[];
-      for(var k=0;k<4;k++){if(k!==i)parts.push(M[k].nm+' '+sign(val(k)-before[k])+M[k].u);}
-      $('why').textContent=heads[i][d>=0?1:0]+' ('+parts.join(', ')+')'+(val(3)<45?' Phase margin is under 45\u00b0.':'');
-    });
-  });
-  $('reset').addEventListener('click',function(){n=start.slice();render();$('why').textContent='Op-amp design is a budget. Every gain has a price.';});
-  render();
-})();
-</script>
+<h1 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 48.0px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">Dat Nguyen</span></h1>
+<p class="p2"><span class="s1">Analog IC design projects. Tested at -40 °C, 125 °C, and 11 p.m. before the deadline.</span></p>
+<h3 style="margin: 0.0px 0.0px 16.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s2">Analog design is all about trade-offs</span></h3>
+<p class="p4"><span class="s2">Power</span></p>
+<p class="p5"><span class="s1"></span><br></p>
+<p class="p6"><span class="s1"></span><br></p>
+<p class="p4"><span class="s2">DC gain</span></p>
+<p class="p5"><span class="s1"></span><br></p>
+<p class="p6"><span class="s1"></span><br></p>
+<p class="p4"><span class="s2">Gain-bandwidth</span></p>
+<p class="p5"><span class="s1"></span><br></p>
+<p class="p6"><span class="s1"></span><br></p>
+<p class="p4"><span class="s2">Phase margin</span></p>
+<p class="p5"><span class="s1"></span><br></p>
+<p class="p6"><span class="s1"></span><br></p>
+<p class="p7"><span class="s2">Op-amp design is a budget. Every gain has a price.</span></p>
+<p class="p8"><span class="s2">Reset</span></p>
+<p class="p9"><span class="s2">Rule-of-thumb coupling for intuition, not simulation data.</span></p>
+<h2 style="margin: 0.0px 0.0px 28.0px 0.0px; font: 22.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">Design projects</span></h2>
+<h3 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">3rd-order sigma-delta modulator</span></h3>
+<p class="p12"><span class="s1">TSMC 90nm · switched-capacitor · 25.6 MHz clock</span></p>
+<p class="p13"><span class="s1">Single-loop, fully differential, 1-bit quantizer. Verified across Monte Carlo and PVT corners.</span></p>
+<p class="p14"><span class="s3"><a href="file:///Users/datnguyen/Documents/GitHub/AnalogDesign_Porfolio/reports/sigma-delta-modulator.pdf">Read the report</a></span></p>
+<p class="p15"><span class="s1">SNR</span></p>
+<p class="p16"><span class="s1">83.5 dB (13.6-bit ENOB)</span></p>
+<p class="p15"><span class="s1">SFDR</span></p>
+<p class="p16"><span class="s1">90.6 dBc</span></p>
+<p class="p15"><span class="s1">Schreier FoM</span></p>
+<p class="p16"><span class="s1">155.5 dB at 3.17 mW</span></p>
+<p class="p15"><span class="s1">Input range</span></p>
+<p class="p16"><span class="s1">±400 mV, ~2% gain error</span></p>
+<h3 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">3.2 GHz integer-N PLL</span></h3>
+<p class="p12"><span class="s1">TSMC 90nm · cross-coupled LC-VCO · 399/400 divider</span></p>
+<p class="p13"><span class="s1">Delayed-reset DFF phase detector with no dead zone, differential charge pump, and a CMFB loop for matching.</span></p>
+<p class="p14"><span class="s3"><a href="file:///Users/datnguyen/Documents/GitHub/AnalogDesign_Porfolio/reports/pll-3p2ghz.pdf">Read the report</a></span></p>
+<p class="p15"><span class="s1">Lock time</span></p>
+<p class="p16"><span class="s1">5 µs</span></p>
+<p class="p15"><span class="s1">Phase noise</span></p>
+<p class="p16"><span class="s1">-86.2 dBc/Hz at 1 MHz</span></p>
+<p class="p15"><span class="s1">VCO tuning</span></p>
+<p class="p16"><span class="s1">4%, 255.9 MHz/V</span></p>
+<p class="p15"><span class="s1">Reference spurs</span></p>
+<p class="p16"><span class="s1">-50 dBc</span></p>
+<h3 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">Class-AB differential op-amp</span></h3>
+<p class="p12"><span class="s1">IBM 180nm · ±0.9 V supply · dual differential pair · pre-layout</span></p>
+<p class="p13"><span class="s1">Fully differential class-AB amplifier with a 5-transistor OTA CMFB loop. The resistive common-mode detector is buffered, and a diode-connected replica cancels the added Vgs. Checked with a 200-run Monte Carlo.</span></p>
+<p class="p14"><span class="s3"><a href="file:///Users/datnguyen/Documents/GitHub/AnalogDesign_Porfolio/reports/class-ab-opamp.pdf">Read the report</a></span></p>
+<p class="p15"><span class="s1">Loop gain</span></p>
+<p class="p16"><span class="s1">48 dB at 1 MHz (50.4 dB low frequency)</span></p>
+<p class="p15"><span class="s1">GBW</span></p>
+<p class="p16"><span class="s1">375 MHz</span></p>
+<p class="p15"><span class="s1">Phase margin</span></p>
+<p class="p16"><span class="s1">50° at 375 MHz</span></p>
+<p class="p15"><span class="s1">Settling (1%)</span></p>
+<p class="p16"><span class="s1">3.55 ns rising, 4.55 ns falling</span></p>
+<p class="p15"><span class="s1">CMFB loop</span></p>
+<p class="p16"><span class="s1">39.5 dB gain, 45.6° phase margin</span></p>
+<h3 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">Synchronous buck regulator</span></h3>
+<p class="p12"><span class="s1">TSMC 180nm · 4.8 V to 2.4 V · 100 kHz PWM · 2 A</span></p>
+<p class="p13"><span class="s1">Non-overlapping PWM drive with 1.5 to 2 ns dead time and a Type-III compensator.</span></p>
+<p class="p14"><span class="s3"><a href="file:///Users/datnguyen/Documents/GitHub/AnalogDesign_Porfolio/reports/buck-regulator.pdf">Read the report</a></span></p>
+<p class="p15"><span class="s1">Efficiency</span></p>
+<p class="p16"><span class="s1">93% at 2 A</span></p>
+<p class="p15"><span class="s1">Load transient</span></p>
+<p class="p16"><span class="s1">&lt; 2% over/undershoot</span></p>
+<p class="p15"><span class="s1">Phase margin</span></p>
+<p class="p16"><span class="s1">&gt; 80°, 46 dB DC gain</span></p>
+<p class="p15"><span class="s1">Ripple</span></p>
+<p class="p16"><span class="s1">18 mV, 12% LIR</span></p>
+<h3 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">Three-stage low-dropout regulator</span></h3>
+<p class="p12"><span class="s1">180nm · Cadence Virtuoso · 1.8 V in, 1.6 V out · 50 mA</span></p>
+<p class="p13"><span class="s1">Current-mirror OTA error amplifier with a fast feed-forward path (Cf and Rf) that adds a left-half-plane zero and cuts transient peaking, driving a large PMOS pass device.</span></p>
+<p class="p14"><span class="s3"><a href="file:///Users/datnguyen/Documents/GitHub/AnalogDesign_Porfolio/reports/ldo-regulator.pdf">Read the report</a></span></p>
+<p class="p15"><span class="s1">DC loop gain</span></p>
+<p class="p16"><span class="s1">59.3 dB at 50 mA</span></p>
+<p class="p15"><span class="s1">Phase margin</span></p>
+<p class="p16"><span class="s1">130° at 25 µA load</span></p>
+<p class="p15"><span class="s1">Quiescent power</span></p>
+<p class="p16"><span class="s1">83.5 µW (46.4 µA)</span></p>
+<p class="p15"><span class="s1">Settling</span></p>
+<p class="p16"><span class="s1">45 ns rising, 188 ns falling</span></p>
+<p class="p15"><span class="s1">Stability</span></p>
+<p class="p16"><span class="s1">CL up to 100 pF</span></p>
+<h3 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.8px 'Helvetica Neue'; color: #e0e6eb; -webkit-text-stroke: #e0e6eb"><span class="s1">Two-stage Miller op-amp, full custom layout</span></h3>
+<p class="p12"><span class="s1">180nm · Cadence Virtuoso · Calibre · pad ring with ESD</span></p>
+<p class="p13"><span class="s1">Common-centroid matching and dummies. DRC and LVS clean. Post-layout results land within about 1% of pre-layout, except phase margin (-7.6°).</span></p>
+<p class="p14"><span class="s3"><a href="file:///Users/datnguyen/Documents/GitHub/AnalogDesign_Porfolio/reports/miller-opamp-layout.pdf">Read the report</a></span></p>
+<p class="p15"><span class="s1">Gain</span></p>
+<p class="p16"><span class="s1">68.1 dB</span></p>
+<p class="p15"><span class="s1">GBW / PM</span></p>
+<p class="p16"><span class="s1">4.9 MHz / 43.2°</span></p>
+<p class="p15"><span class="s1">CMRR / PSRR+</span></p>
+<p class="p16"><span class="s1">63.1 dB / ~67 dB</span></p>
+<p class="p15"><span class="s1">Slew</span></p>
+<p class="p16"><span class="s1">1.52 / 1.37 V/µs</span></p>
 </body>
 </html>
